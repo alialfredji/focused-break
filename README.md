@@ -8,7 +8,10 @@
 
 A Mac focus timer that makes breaks hard to miss. Work with a clear screen, then let a moving image or black hole remind you to step away.
 
-[Download the latest release](https://github.com/alialfredji/focused-break/releases/latest) · [How to use it](docs/USAGE.md) · [Installation](docs/INSTALL.md) · [Privacy](docs/PRIVACY.md)
+- [Download the latest release](https://github.com/alialfredji/focused-break/releases/latest)
+- [How to use it](docs/USAGE.md)
+- [Installation](docs/INSTALL.md)
+- [Privacy](docs/PRIVACY.md)
 
 <p align="center">
   <img src="Sources/EventHorizon/HaveABreak.gif" width="370" alt="Animated Have a Break reminder with a dog holding a cup">
@@ -19,7 +22,7 @@ A Mac focus timer that makes breaks hard to miss. Work with a clear screen, then
 - Choose focus sessions from **2 to 120 minutes**.
 - Pick the **Have a break** animation, a **black hole**, or **your own image or GIF**.
 - Add desktop distortion, or reduce motion for a calmer break.
-- Give yourself **5–300 seconds** before a break can be paused or ended. You can always quit.
+- Give yourself **5 to 300 seconds** before a break can be paused or ended. You can always quit.
 - When your break ends, the app comes forward so you can start your next session.
 
 No account or subscription. Your settings and image stay on your Mac.
